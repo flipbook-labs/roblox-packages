@@ -8,7 +8,7 @@ return {
 		version = "0.6.0",
 		dev_dependencies = {
 			["agent-skills"] = {
-				rev = "v0.9.0",
+				rev = "v0.10.1",
 				sourceKind = "github",
 				source = "https://github.com/flipbook-labs/agent-skills",
 			},
